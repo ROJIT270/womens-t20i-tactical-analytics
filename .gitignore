@@ -1,0 +1,20 @@
+# Raw & processed datasets
+data/
+*.csv
+*.json
+*.zip
+*.hyper
+
+# Academic & non-sharable files
+*.pdf
+*.docx
+*.mp4
+*.mkv
+*QP*
+*INDVASGNMT*
+
+# Python & OS junk
+.venv/
+__pycache__/
+.env
+.DS_Store
